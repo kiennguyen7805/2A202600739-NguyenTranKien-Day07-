@@ -1,7 +1,7 @@
 # Báo Cáo Lab 7: Embedding & Vector Store
 
 **Họ tên:** Nguyễn Trần Kiên
-**Nhóm:** ______
+**Nhóm:** VANFIST
 **Ngày:** 05/06/2026
 
 ---
